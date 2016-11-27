@@ -1,4 +1,5 @@
 # GET students/list
+Returns an array of all students.
 
 ## Example Response
 ````javascript
