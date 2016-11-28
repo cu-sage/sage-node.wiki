@@ -1,15 +1,15 @@
 #GET Endpoints
 
 * [GET assignments/list](GET-assignments-list)
-* [GET assignments/show](GET-assignments-show)
+* [GET assignments/:id](GET-assignments-id)
 * [GET classes/list](GET-classes-list)
-* [GET classes/show](GET-classes-show)
+* [GET classes/:id](GET-classes-id)
 * [GET quests/list](GET-quests-list)
-* [GET quests/show](GET-quests-show)
+* [GET quests/:id](GET-quests-id)
 * [GET students/list](GET-students-list)
-* [GET students/show](GET-students-show)
+* [GET students/:id](GET-students-id)
 * [GET teachers/list](GET-teachers-list)
-* [GET teachers/show](GET-teachers-show)
+* [GET teachers/:id](GET-teachers-id)
 
 #POST Endpoints
 

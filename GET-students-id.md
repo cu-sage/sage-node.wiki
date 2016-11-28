@@ -1,4 +1,4 @@
-# GET students/show
+# GET students/:id
 Returns information for a specified student.
 
 ## Example Response

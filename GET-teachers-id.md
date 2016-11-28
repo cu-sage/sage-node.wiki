@@ -1,4 +1,4 @@
-# GET teachers/show
+# GET teachers/:id
 Returns information for a specified teacher.
 
 ## Example Response

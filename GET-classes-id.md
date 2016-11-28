@@ -1,4 +1,4 @@
-# GET classes/show
+# GET classes/:id
 Returns information for a specified class.
 
 ## Example Response
