@@ -1,5 +1,6 @@
 #GET Endpoints
 
+* [GET assessments/latest](GET-assessments-latest)
 * [GET assignments/list](GET-assignments-list)
 * [GET assignments/:id](GET-assignments-id)
 * [GET classes/list](GET-classes-list)
@@ -13,6 +14,14 @@
 
 #POST Endpoints
 
+* [POST assignments/new](POST-assignments-new)
+* [POST assignments/update_teacher](POST-assignments-update_teacher)
+* [POST assignments/update_xml](POST-assignments-update_xml)
+* [POST assignments/update_quest](POST-assignments-update_quest)
 * [POST classes/new](POST-classes-new)
+* [POST classes/update_teacher](POST-classes-update_teacher)
+* [POST classes/remove_teacher](POST-classes-remove_teacher)
+* [POST classes/add_student](POST-classes-add_student)
+* [POST classes/remove_student](POST-classes-remove_student)
 * [POST students/new](POST-students-new)
 * [POST teachers/new](POST-teachers-new)
