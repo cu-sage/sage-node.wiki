@@ -8,7 +8,9 @@ Returns the latest assessment for a specified student.
 | assignment | required | The identifier of the assignment. |  | "A01" |
 
 ## Example Request
+````
 localhost:8081/assessments/latest/?student=harryp&assignment=A01
+````
 
 ## Example Response
 ````javascript{
