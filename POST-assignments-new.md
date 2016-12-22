@@ -1,15 +1,15 @@
-# POST classes/new
+# POST assignments/new
 Creates a new assignment.
 
 ## Body Parameters
 | Name | Required | Description | Default Value | Example |
 | ---- | -------- | ----------- | ------------- | ------- |
-| teacher_id    | required | The identifier of the teacher creating the assignment. |  |  |
-| xml           | required | The xml of the assingment as a string. |  |  |
-| points_total   | required | The total number of points the assignment is worth. |  |  |
-| quest         | optional | The identifier of the quest the assignment is in. |  |  |
-| quest_sort     | optional |  |  |  |
-| points_unlock  | optional | The number of points necessary to unlock the assignment in a quest. |  |  |
+| teacher_id    | required | The identifier of the teacher creating the assignment as a string. |  | 582a1c125789252c48ada271 |
+| xml           | required | The xml of the assingment as a string. |  | <xml></xml> |
+| points_total   | required | The total number of points the assignment is worth. |  | 20 |
+| quest         | optional | The identifier of the quest the assignment is in. |  | 5850572b933e66251008dc90 |
+| quest_sort     | optional |  |  | 5 |
+| points_unlock  | optional | The number of points necessary to unlock the assignment in a quest. |  | 10 |
 
 ## Example Request
 ````javascript
